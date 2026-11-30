@@ -48,5 +48,5 @@ export const invite = {
   ] as Fn[],
   rsvp: [{ name: "Dr. Arun Kumar Gupta", phone: "+91 94142 46833" }] as { name: string; phone: string }[],
   // Portrait photos in /public/photos; the section stays hidden while empty.
-  preWeddingPhotos: ["/photos/prewed-1.webp", "/photos/prewed-2.webp", "/photos/prewed-3.webp"] as string[],
+  preWeddingPhotos: ["/photos/prewed-1.webp", "/photos/prewed-2.webp", "/photos/prewed-4.webp", "/photos/prewed-3.webp"] as string[],
 };
