@@ -6,7 +6,8 @@ export type Fn = {
   date: string;
   time: string;
   venue: string;
-  theme?: { label: string; dots: string[] };
+  // Dress code: each entry is shown as its colour swatches followed by its words, e.g. ● Gents in black.
+  dress?: { text: string; colours: string[] }[];
 };
 
 export const invite = {
@@ -38,9 +39,9 @@ export const invite = {
     dateLine: "on Tuesday, 16th Feb 2027",
   },
   functions: [
-    { key: "mehndi", name: "Mehndi Ceremony", date: "Monday, 15th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", theme: { label: "Green dress", dots: ["#3f6b3a", "#7fa35b", "#b9cf8e"] } },
-    { key: "sangeet", name: "Sangeet", tagline: "Hitched on the Beat & Dancing Feet", date: "Monday, 15th Feb 2027", time: "7:00 PM", venue: "Wild Rose Resort, Pushkar", theme: { label: "Black gents, golden ladies", dots: ["#111111", "#c9a227", "#e6c866"] } },
-    { key: "haldi", name: "Haldi", date: "Tuesday, 16th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", theme: { label: "Powder blue gents, pink ladies", dots: ["#b0c9e6", "#f2b6c6", "#ffffff"] } },
+    { key: "mehndi", name: "Mehndi Ceremony", date: "Monday, 15th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Everyone in shades of green", colours: ["#3f6b3a", "#7fa35b", "#b9cf8e"] }] },
+    { key: "sangeet", name: "Sangeet", tagline: "Hitched on the Beat & Dancing Feet", date: "Monday, 15th Feb 2027", time: "7:00 PM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Gents in black", colours: ["#111111"] }, { text: "Ladies in gold", colours: ["#c9a227"] }] },
+    { key: "haldi", name: "Haldi", date: "Tuesday, 16th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Gents in powder blue", colours: ["#b0c9e6"] }, { text: "Ladies in pink", colours: ["#f2b6c6"] }] },
     { key: "baraat", name: "Baraat Swagat", tagline: "The Groom Grand Welcome", date: "Tuesday, 16th Feb 2027", time: "8:00 PM", venue: "Wild Rose Resort, Pushkar" },
     { key: "dinner", name: "Wedding Dinner", tagline: "A feast of love", date: "Tuesday, 16th Feb 2027", time: "8:30 PM onwards", venue: "Wild Rose Resort, Pushkar" },
     { key: "phere", name: "Mangal Phere", tagline: "An Eternal Promise", date: "Tuesday, 16th Feb 2027", time: "11:30 PM", venue: "Wild Rose Resort, Pushkar" },

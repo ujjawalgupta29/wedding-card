@@ -30,7 +30,6 @@ function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
         {fn.tagline && <p className="mt-[3cqw] text-[3.8cqw] italic">({fn.tagline})</p>}
         <p className={`${heading} mt-[3cqw] text-[8cqw] leading-[1.05]`}>{fn.name}</p>
         <p className="mt-[4cqw] text-[4.6cqw]">{fn.time}</p>
-        <p className="mt-[2cqw] text-[4cqw]">at {fn.venue}</p>
       </div>
       {l.photo && (
         <div className="absolute inset-x-[12%] bottom-[8%] overflow-hidden rounded-t-full border border-gold/50 shadow-md" style={{ height: "46%" }}>
@@ -43,12 +42,19 @@ function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
 }
 
 function ThemePill({ fn }: { fn: Fn }) {
-  if (!fn.theme) return null;
+  if (!fn.dress?.length) return null;
   return (
-    <div className="mx-auto mt-3 flex w-fit items-center gap-2 rounded-full border border-gold/50 bg-paper px-3 py-1.5 text-[13px] text-ink">
-      <span className="uppercase tracking-wider text-gold">Colour theme</span>
-      <span>{fn.theme.label}</span>
-      <span className="flex gap-1">{fn.theme.dots.map((c) => <i key={c} className="block size-3 rounded-full border border-black/10" style={{ background: c }} />)}</span>
+    <div className="mx-auto mt-3 flex w-fit flex-col items-center gap-1 rounded-2xl border border-gold/50 bg-paper px-4 py-2 text-ink">
+      <span className="text-[11px] uppercase tracking-[0.25em] text-gold">Dress code</span>
+      <span className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[14px]">
+        {fn.dress.map((d, i) => (
+          <span key={d.text} className="flex items-center gap-1.5">
+            {i > 0 && <span aria-hidden className="mr-1.5 text-gold">·</span>}
+            <span className="flex -space-x-1">{d.colours.map((c) => <i key={c} className="block size-3.5 rounded-full border border-black/15" style={{ background: c }} />)}</span>
+            {d.text}
+          </span>
+        ))}
+      </span>
     </div>
   );
 }
@@ -86,6 +92,7 @@ export function CelebrationsRow() {
     <section className="flex min-h-svh flex-col items-center justify-center bg-paper py-8">
       <p className="text-[12px] uppercase tracking-[0.35em] text-gold">Save the dates</p>
       <h2 className={`${heading} mb-1 text-3xl`}>The celebrations</h2>
+      <p className="mb-1 text-[15px]">All at {invite.venueShort}</p>
       <p className="mb-5 text-sm italic text-ink/70">Swipe sideways, tap a card to open it</p>
       <div className="relative w-full max-w-[460px]">
         <div ref={ref} onScroll={onScroll} className="flex w-full snap-x snap-mandatory gap-4 overflow-x-auto px-[16vw] pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-[90px]">
