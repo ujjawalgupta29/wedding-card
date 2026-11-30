@@ -39,12 +39,12 @@ export const invite = {
     dateLine: "on Tuesday, 16th Feb 2027",
   },
   functions: [
-    { key: "mehndi", name: "Mehndi Ceremony", date: "Monday, 15th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Everyone in shades of green", colours: ["#3f6b3a", "#7fa35b", "#b9cf8e"] }] },
-    { key: "sangeet", name: "Sangeet", tagline: "Hitched on the Beat & Dancing Feet", date: "Monday, 15th Feb 2027", time: "7:00 PM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Gents in black", colours: ["#111111"] }, { text: "Ladies in gold", colours: ["#c9a227"] }] },
-    { key: "haldi", name: "Haldi", date: "Tuesday, 16th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Gents in powder blue", colours: ["#b0c9e6"] }, { text: "Ladies in pink", colours: ["#f2b6c6"] }] },
-    { key: "baraat", name: "Baraat Swagat", tagline: "The Groom Grand Welcome", date: "Tuesday, 16th Feb 2027", time: "8:00 PM", venue: "Wild Rose Resort, Pushkar" },
+    { key: "mehndi", name: "Mehndi Ceremony", tagline: "High on Henna", date: "Monday, 15th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Everyone in shades of green", colours: ["#3f6b3a", "#7fa35b", "#b9cf8e"] }] },
+    { key: "sangeet", name: "Sangeet", tagline: "Beats and Blings", date: "Monday, 15th Feb 2027", time: "7:00 PM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Gents in black", colours: ["#111111"] }, { text: "Ladies in gold", colours: ["#c9a227"] }] },
+    { key: "haldi", name: "Haldi", tagline: "Turmeric and Thumkas", date: "Tuesday, 16th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Gents in powder blue", colours: ["#b0c9e6"] }, { text: "Ladies in pink", colours: ["#f2b6c6"] }] },
+    { key: "baraat", name: "Baraat Swagat", tagline: "The Grand Welcome", date: "Tuesday, 16th Feb 2027", time: "8:00 PM", venue: "Wild Rose Resort, Pushkar" },
     { key: "dinner", name: "Wedding Dinner", tagline: "A feast of love", date: "Tuesday, 16th Feb 2027", time: "8:30 PM onwards", venue: "Wild Rose Resort, Pushkar" },
-    { key: "phere", name: "Mangal Phere", tagline: "An Eternal Promise", date: "Tuesday, 16th Feb 2027", time: "11:30 PM", venue: "Wild Rose Resort, Pushkar" },
+    { key: "phere", name: "Mangal Phere", tagline: "Eternal Vows", date: "Tuesday, 16th Feb 2027", time: "11:30 PM", venue: "Wild Rose Resort, Pushkar" },
   ] as Fn[],
   rsvp: [{ name: "Dr. Arun Kumar Gupta", phone: "+91 94142 46833" }] as { name: string; phone: string }[],
   // Portrait photos in /public/photos; the section stays hidden while empty.
