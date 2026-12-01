@@ -12,7 +12,7 @@ type Layout = { art: string[]; box: string };
 const layouts: Record<string, Layout> = {
   mehndi: { art: ["/art/mehndi.webp"], box: "left-0 top-[33%] w-[62%]" },
   sangeet: { art: ["/art/sangeet.webp"], box: "left-[38%] top-[28%] w-[60%]" },
-  haldi: { art: ["/art/haldi.webp"], box: "left-0 top-[28%] w-[62%]" },
+  haldi: { art: ["/art/haldi.webp"], box: "left-0 top-[22%] w-[62%]" },
   baraat: { art: ["/art/vivah.webp"], box: "left-[32%] top-[30%] w-[66%]" },
   dinner: { art: ["/art/rsvp-top.webp", "/art/rsvp-bottom.webp"], box: "left-0 top-[30%] w-full" },
   phere: { art: ["/art/phere.webp"], box: "left-[26%] top-[40%] w-[70%]" },
