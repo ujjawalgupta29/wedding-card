@@ -39,9 +39,9 @@ export const invite = {
     dateLine: "on Tuesday, 16th Feb 2027",
   },
   functions: [
-    { key: "mehndi", name: "Mehndi Ceremony", tagline: "High on Henna", date: "Monday, 15th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Shades of green", colours: ["#3f6b3a", "#7fa35b", "#b9cf8e"] }] },
-    { key: "sangeet", name: "Sangeet", tagline: "Beats and Blings", date: "Monday, 15th Feb 2027", time: "7:00 PM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Men in black", colours: ["#111111"] }, { text: "Women in gold", colours: ["#c9a227"] }] },
-    { key: "haldi", name: "Haldi", tagline: "Turmeric and Thumkas", date: "Tuesday, 16th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Men in powder blue", colours: ["#b0c9e6"] }, { text: "Women in pink", colours: ["#f2b6c6"] }] },
+    { key: "mehndi", name: "Mehndi Ceremony", tagline: "High on Henna", date: "Monday, 15th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Shades of Green", colours: ["#3f6b3a", "#7fa35b", "#b9cf8e"] }] },
+    { key: "sangeet", name: "Sangeet", tagline: "Beats and Blings", date: "Monday, 15th Feb 2027", time: "7:00 PM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Men in Black", colours: ["#111111"] }, { text: "Women in Gold", colours: ["#c9a227"] }] },
+    { key: "haldi", name: "Haldi", tagline: "Turmeric and Thumkas", date: "Tuesday, 16th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Men in Powder Blue", colours: ["#b0c9e6"] }, { text: "Women in Pink", colours: ["#f2b6c6"] }] },
     { key: "baraat", name: "Baraat Swagat", tagline: "The Grand Welcome", date: "Tuesday, 16th Feb 2027", time: "8:00 PM", venue: "Wild Rose Resort, Pushkar" },
     { key: "dinner", name: "Wedding Dinner", tagline: "A feast of love", date: "Tuesday, 16th Feb 2027", time: "8:30 PM onwards", venue: "Wild Rose Resort, Pushkar" },
     { key: "phere", name: "Mangal Phere", tagline: "Eternal Vows", date: "Tuesday, 16th Feb 2027", time: "11:30 PM", venue: "Wild Rose Resort, Pushkar" },
