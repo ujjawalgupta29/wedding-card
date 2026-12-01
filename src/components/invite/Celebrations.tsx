@@ -83,9 +83,9 @@ export function CelebrationsRow() {
   }, []);
 
   return (
-    <section className="flex min-h-svh flex-col items-center justify-center bg-paper py-8">
+    <section className="flex min-h-svh flex-col items-center justify-center bg-paper px-4 py-8 text-center">
       <p className="text-[12px] uppercase tracking-[0.35em] text-gold">Save the dates</p>
-      <h2 className={`${heading} mb-1 text-3xl`}>Join us for the celebrations</h2>
+      <h2 className={`${heading} mb-1 text-balance text-2xl sm:text-3xl`}>Join us for the celebrations</h2>
       <p className="mb-1 text-[15px]">Rituals, music and celebration</p>
       <p className="mb-5 text-sm italic text-ink/70">All at {invite.venueShort}</p>
       <div className="relative w-full max-w-[460px]">
