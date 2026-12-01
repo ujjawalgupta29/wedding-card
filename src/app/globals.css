@@ -6,7 +6,7 @@
 @theme inline {
   --color-paper: #fbf5e6;
   --color-ink: #3a3d1e;
-  --color-gold: #a97c3c;
+  --color-gold: #94692f;
   --font-heading: var(--font-cinzel), serif;
   --font-body: var(--font-cormorant), serif;
   --font-deva: var(--font-devanagari), serif;
@@ -123,7 +123,7 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-paper text-ink;
+    @apply bg-paper text-ink font-medium;
   }
 }
 

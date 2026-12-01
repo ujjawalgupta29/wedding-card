@@ -26,7 +26,7 @@ function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
       {l.art.map((a, i) => <Art key={a} src={a} kind={animate ? (i ? "rise" : "grow") : undefined} origin={i ? "bottom" : "top"} />)}
       <div className={`absolute flex flex-col items-center px-[4cqw] text-center ${l.box}`}>
         <p className="text-[3.4cqw] uppercase tracking-[0.25em] text-gold">{day}</p>
-        <p className="text-[3.2cqw] uppercase tracking-[0.2em] text-gold">{rest.join(", ")}</p>
+        <p className="text-[max(15px,3.2cqw)] uppercase tracking-[0.2em] text-gold">{rest.join(", ")}</p>
         {fn.tagline && <p className="mt-[3cqw] text-[3.8cqw] italic">({fn.tagline})</p>}
         <p className={`${heading} mt-[3cqw] text-[8cqw] leading-[1.05]`}>{fn.name}</p>
         <p className="mt-[4cqw] text-[4.6cqw]">{fn.time}</p>
@@ -39,7 +39,7 @@ function ThemePill({ fn }: { fn: Fn }) {
   if (!fn.dress?.length) return null;
   return (
     <div className="mx-auto mt-3 flex w-fit flex-col items-center gap-1 rounded-2xl border border-gold/50 bg-paper px-4 py-2 text-ink">
-      <span className="text-[11px] uppercase tracking-[0.25em] text-gold">Dress code</span>
+      <span className="text-[12px] uppercase tracking-[0.25em] text-gold">Dress code</span>
       <span className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[14px]">
         {fn.dress.map((d, i) => (
           <span key={d.text} className="flex items-center gap-1.5">
@@ -84,7 +84,7 @@ export function CelebrationsRow() {
 
   return (
     <section className="flex min-h-svh flex-col items-center justify-center bg-paper px-4 py-8 text-center">
-      <p className="text-[12px] uppercase tracking-[0.35em] text-gold">Save the dates</p>
+      <p className="text-[12px] uppercase tracking-[0.3em] text-gold">Save the dates</p>
       <h2 className={`${heading} mb-1 text-balance text-2xl sm:text-3xl`}>Join us for the celebrations</h2>
       <p className="mb-1 text-[15px]">Rituals, music and celebration</p>
       <p className="mb-5 text-sm italic text-ink/70">All at {invite.venueShort}</p>

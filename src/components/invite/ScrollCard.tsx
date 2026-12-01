@@ -64,9 +64,9 @@ export function ScrollCard() {
           <div className="flex flex-col items-center px-[4cqw] pt-[2.5cqw] text-center">
             <Monogram />
             <motion.div initial={false} animate={{ opacity: open ? 1 : 0 }} transition={{ duration: 0.9, delay: open ? 0.7 : 0 }} className="flex flex-col items-center">
-              <p className="mt-[5cqw] text-[2.6cqw] uppercase tracking-[0.3em] text-gold">Wedding Invitation</p>
+              <p className="mt-[5cqw] text-[max(12px,2.6cqw)] uppercase tracking-[0.3em] text-gold">Wedding Invitation</p>
               <p className={`${heading} text-gold-foil mt-[2.5cqw] text-[9cqw] leading-none`}>{invite.groom}</p>
-              <p className="my-[1.5cqw] text-[2.4cqw] uppercase tracking-[0.3em] text-gold">and</p>
+              <p className="my-[1.5cqw] text-[max(11px,2.4cqw)] uppercase tracking-[0.3em] text-gold">and</p>
               <p className={`${heading} text-gold-foil text-[9cqw] leading-none`}>{invite.bride}</p>
               <a
                 href={calendarUrl()}
@@ -78,7 +78,7 @@ export function ScrollCard() {
                 <CalendarDays className="size-[3.6cqw] text-gold" />
                 {invite.dateLabel}
               </a>
-              <p className="mt-[1cqw] text-[2.3cqw] italic text-gold">Tap the date to add it to your calendar</p>
+              <p className="mt-[1cqw] text-[max(11px,2.3cqw)] italic text-gold">Tap the date to add it to your calendar</p>
               <p className="mt-[2.5cqw] text-[3.6cqw]">{invite.venueShort}</p>
             </motion.div>
           </div>

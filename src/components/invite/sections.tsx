@@ -6,7 +6,7 @@ import { Card } from "./Card";
 import { Art, Reveal } from "./Reveal";
 
 const h = "font-heading uppercase";
-const Eyebrow = ({ children }: { children: React.ReactNode }) => <p className="text-[3cqw] uppercase tracking-[0.3em] text-gold">{children}</p>;
+const Eyebrow = ({ children }: { children: React.ReactNode }) => <p className="text-[max(14px,3cqw)] uppercase tracking-[0.3em] text-gold">{children}</p>;
 const pill = "inline-flex items-center gap-[1.8cqw] rounded-full border border-gold bg-[#f1e7cf] px-[5cqw] py-[2cqw] text-[3.8cqw]";
 
 export function BlessingsCard() {
@@ -34,7 +34,7 @@ export function FamiliesCard() {
         <p className="mb-[4cqw] mt-[1cqw] text-[3.6cqw] italic">we joyfully invite you to the wedding of</p>
         <p className={`${h} text-gold-foil text-[10cqw] leading-none`}>{f.groom}</p>
         <p className="mt-[1.5cqw] text-[3.4cqw] italic">{f.groomParents}</p>
-        <p className="my-[3cqw] text-[2.8cqw] uppercase tracking-[0.3em] text-gold">with</p>
+        <p className="my-[3cqw] text-[max(13px,2.8cqw)] uppercase tracking-[0.3em] text-gold">with</p>
         <p className={`${h} text-gold-foil text-[10cqw] leading-none`}>{f.bride}</p>
         <p className="mt-[1.5cqw] text-[3.4cqw] italic">{f.brideParents}</p>
         <p className="mt-[5cqw] text-[3.8cqw]">{f.dateLine}</p>
@@ -48,7 +48,7 @@ export function PreWeddingRow() {
   if (!photos.length) return null; // shown only once photos are added in invite-config
   return (
     <section className="flex min-h-svh flex-col items-center justify-center bg-paper py-8">
-      <p className="text-[12px] uppercase tracking-[0.35em] text-gold">{invite.groom} &amp; {invite.bride}</p>
+      <p className="text-[12px] uppercase tracking-[0.3em] text-gold">{invite.groom} &amp; {invite.bride}</p>
       <h2 className={`${h} mb-1 text-3xl`}>Pre-wedding shoot</h2>
       <p className="mb-5 text-sm italic text-ink/70">Swipe sideways to see more</p>
       <div className="w-full max-w-[460px]">
