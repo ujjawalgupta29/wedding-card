@@ -5,7 +5,7 @@ import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { invite, type Fn } from "@/lib/invite-config";
 import { Art } from "./Reveal";
 
-const heading = "font-heading uppercase";
+const heading = "font-script";
 const size = "w-[min(100vw,460px,calc(100svh*9/16))]";
 
 type Layout = { art: string[]; box: string };
@@ -27,7 +27,7 @@ function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
       <div className={`absolute flex flex-col items-center px-[4cqw] text-center ${l.box}`}>
         <p className="text-[3.4cqw] uppercase tracking-[0.25em] text-gold">{day}</p>
         <p className="text-[max(15px,3.2cqw)] uppercase tracking-[0.2em] text-gold">{rest.join(", ")}</p>
-        <p className={`${heading} mt-[3cqw] text-[8cqw] leading-[1.05]`}>{fn.tagline ?? fn.name}</p>
+        <p className={`${heading} mt-[3cqw] text-[12cqw] leading-[1.05]`}>{fn.tagline ?? fn.name}</p>
         {fn.tagline && <p className="mt-[3cqw] text-[3.8cqw] italic">({fn.name})</p>}
         <p className="mt-[4cqw] text-[4.6cqw]">{fn.time}</p>
         <ThemePill fn={fn} />
@@ -86,7 +86,7 @@ export function CelebrationsRow() {
   return (
     <section className="flex min-h-svh flex-col items-center justify-center bg-paper px-4 py-8 text-center">
       <p className="text-[12px] uppercase tracking-[0.3em] text-gold">Save the dates</p>
-      <h2 className={`${heading} mb-1 text-balance text-2xl sm:text-3xl`}>Join us for the celebrations</h2>
+      <h2 className={`${heading} mb-1 text-balance text-4xl sm:text-5xl`}>Join us for the celebrations</h2>
       <p className="mb-1 text-[15px]">Rituals, music and celebration</p>
       <p className="mb-5 text-sm italic text-ink/70">All at <strong className="font-bold text-ink">{invite.venueShort}</strong></p>
       <div className="relative w-full max-w-[460px]">

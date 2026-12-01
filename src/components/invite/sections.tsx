@@ -5,7 +5,8 @@ import { invite } from "@/lib/invite-config";
 import { Card } from "./Card";
 import { Art, Reveal } from "./Reveal";
 
-const h = "font-heading uppercase";
+const h = "font-script";
+const hc = "font-heading uppercase";
 const Eyebrow = ({ children }: { children: React.ReactNode }) => <p className="text-[max(14px,3cqw)] uppercase tracking-[0.3em] text-gold">{children}</p>;
 const pill = "inline-flex items-center gap-[1.8cqw] rounded-full border border-gold bg-[#f1e7cf] px-[5cqw] py-[2cqw] text-[3.8cqw]";
 
@@ -17,7 +18,7 @@ export function BlessingsCard() {
       <Art src="/art/lotus.webp" kind="rise" origin="bottom" />
       <div className="absolute inset-x-0 top-[30%] flex flex-col items-center gap-[2cqw] text-center">
         <p className="text-[3.6cqw] italic">With the blessings of</p>
-        {invite.grandparents.map((g) => <p key={g} className={`${h} text-[6cqw]`}>{g}</p>)}
+        {invite.grandparents.map((g) => <p key={g} className={`${h} text-[9cqw]`}>{g}</p>)}
       </div>
     </Card>
   );
@@ -32,10 +33,10 @@ export function FamiliesCard() {
       <Reveal kind="rise" className="absolute inset-x-0 top-[27%] flex flex-col items-center px-[8cqw] text-center">
         <p className="text-[3.6cqw] italic">With the blessings of our families</p>
         <p className="mb-[4cqw] mt-[1cqw] text-[3.6cqw] italic">we joyfully invite you to the wedding of</p>
-        <p className={`${h} text-gold-foil text-[10cqw] leading-none`}>{f.groom}</p>
+        <p className={`${h} text-gold-foil text-[15cqw] leading-none`}>{f.groom}</p>
         <p className="mt-[1.5cqw] text-[3.4cqw] italic">{f.groomParents}</p>
         <p className="my-[3cqw] text-[max(13px,2.8cqw)] uppercase tracking-[0.3em] text-gold">with</p>
-        <p className={`${h} text-gold-foil text-[10cqw] leading-none`}>{f.bride}</p>
+        <p className={`${h} text-gold-foil text-[15cqw] leading-none`}>{f.bride}</p>
         <p className="mt-[1.5cqw] text-[3.4cqw] italic">{f.brideParents}</p>
         <p className="mt-[5cqw] text-[3.8cqw]">{f.dateLine}</p>
       </Reveal>
@@ -49,7 +50,7 @@ export function PreWeddingRow() {
   return (
     <section className="flex min-h-svh flex-col items-center justify-center bg-paper py-8">
       <p className="text-[12px] uppercase tracking-[0.3em] text-gold">{invite.groom} &amp; {invite.bride}</p>
-      <h2 className={`${h} mb-1 text-3xl`}>Pre-wedding shoot</h2>
+      <h2 className={`${h} mb-1 text-5xl`}>Pre-wedding shoot</h2>
       <p className="mb-5 text-sm italic text-ink/70">Swipe sideways to see more</p>
       <div className="w-full max-w-[460px]">
         <div className="flex w-full snap-x snap-mandatory gap-4 overflow-x-auto px-[16vw] pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-[90px]">
@@ -77,7 +78,7 @@ export function WishesCard() {
     <Card>
       <Art src="/art/corner-top.webp" kind="drop" origin="top left" />
       <Reveal kind="rise" className="absolute inset-x-0 top-[28%] flex flex-col items-center gap-[3cqw] px-[9cqw] text-center">
-        <h2 className={`${h} text-[8cqw]`}>Send your wishes</h2>
+        <h2 className={`${h} text-[12cqw]`}>Send your wishes</h2>
         <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Your name" className="w-full rounded-md border border-gold/40 bg-white/60 px-[3cqw] py-[2.4cqw] text-[4cqw] outline-none focus:border-gold" />
         <textarea value={msg} onChange={(e) => setMsg(e.target.value)} rows={4} placeholder="Write a message for the couple" className="w-full resize-none rounded-md border border-gold/40 bg-white/60 px-[3cqw] py-[2.4cqw] text-[4cqw] outline-none focus:border-gold" />
         <button type="button" disabled={!ok} onClick={send} className={`${pill} disabled:opacity-50`}><Send className="size-[3.8cqw]" />Send wishes on WhatsApp</button>
@@ -128,7 +129,7 @@ export function PhotosCard() {
       <Art src="/art/corner-top.webp" kind="drop" origin="top left" />
       <Art src="/art/lotus.webp" kind="rise" origin="bottom" />
       <Reveal kind="rise" className="absolute inset-x-0 top-[26%] flex flex-col items-center gap-[3cqw] px-[9cqw] text-center">
-        <h2 className={`${h} text-[8cqw]`}>Share your photos</h2>
+        <h2 className={`${h} text-[12cqw]`}>Share your photos</h2>
         <p className="text-[3.8cqw] italic">Clicked a lovely moment of the couple?<br />Add it to their wedding album</p>
         <button type="button" onClick={() => input.current?.click()} className="flex w-full flex-col items-center gap-[1.5cqw] rounded-md border border-dashed border-gold bg-white/50 py-[6cqw] text-[4cqw]">
           <Camera className="size-[6cqw] text-gold" />Tap to add photos of the couple
@@ -166,7 +167,7 @@ export function RsvpCard() {
       <Reveal kind="rise" className="absolute inset-x-0 top-[34%] flex flex-col items-center gap-[2cqw] px-[10cqw] text-center">
         <p className="text-[3.8cqw] italic">Your gracious presence will make<br />our celebration truly special</p>
         <p className="mt-[2cqw] text-[3.8cqw] italic">We look forward to celebrating<br />this joyous occasion with you</p>
-        <h2 className={`${h} my-[2cqw] text-[14cqw] leading-none`}>RSVP</h2>
+        <h2 className={`${hc} my-[2cqw] text-[14cqw] leading-none`}>RSVP</h2>
         {invite.rsvp.map((r) => (
           <div key={r.name} className="flex flex-col items-center gap-[2cqw]">
             <p className="text-[4.4cqw]">{r.name}</p>
@@ -189,7 +190,7 @@ export function VenueCard() {
       <Art src="/art/venue-bottom.webp" kind="rise" origin="bottom" />
       <Reveal kind="rise" className="absolute inset-x-0 top-[11%] flex flex-col items-center px-[8cqw] text-center">
         <Eyebrow>The venue</Eyebrow>
-        <h2 className={`${h} mt-[2cqw] max-w-[60cqw] text-[8cqw] leading-[1.05]`}>{invite.venueName}</h2>
+        <h2 className={`${h} mt-[2cqw] max-w-[70cqw] text-[12cqw] leading-[1.05]`}>{invite.venueName}</h2>
         <p className="mt-[2cqw] text-[4cqw]">{invite.venueAddress}</p>
         <a href={invite.mapsUrl} target="_blank" rel="noopener noreferrer" className={`${pill} mt-[3cqw]`}><MapPin className="size-[3.8cqw] text-gold" />Open in Google Maps</a>
         <div className="mt-[4cqw] h-[30cqw] w-[64cqw] overflow-hidden rounded-md border border-gold/40 shadow-md">

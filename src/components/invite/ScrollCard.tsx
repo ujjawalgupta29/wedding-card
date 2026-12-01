@@ -7,7 +7,7 @@ import { Card } from "./Card";
 import { Art } from "./Reveal";
 import { Petals } from "./Petals";
 
-const heading = "font-heading uppercase";
+const heading = "font-script";
 
 // Logo art lives in /public/art/monogram (us-1 … us-6); pick one via invite.monogramLogo.
 // The logos have transparent backgrounds, so they sit directly on the scroll paper.
@@ -65,9 +65,9 @@ export function ScrollCard() {
             <Monogram />
             <motion.div initial={false} animate={{ opacity: open ? 1 : 0 }} transition={{ duration: 0.9, delay: open ? 0.7 : 0 }} className="flex flex-col items-center">
               <p className="mt-[5cqw] text-[max(12px,2.6cqw)] uppercase tracking-[0.3em] text-gold">Wedding Invitation</p>
-              <p className={`${heading} text-gold-foil mt-[2.5cqw] text-[9cqw] leading-none`}>{invite.groom}</p>
+              <p className={`${heading} text-gold-foil mt-[2.5cqw] text-[14cqw] leading-none`}>{invite.groom}</p>
               <p className="my-[1.5cqw] text-[max(11px,2.4cqw)] uppercase tracking-[0.3em] text-gold">and</p>
-              <p className={`${heading} text-gold-foil text-[9cqw] leading-none`}>{invite.bride}</p>
+              <p className={`${heading} text-gold-foil text-[14cqw] leading-none`}>{invite.bride}</p>
               <a
                 href={calendarUrl()}
                 target="_blank"

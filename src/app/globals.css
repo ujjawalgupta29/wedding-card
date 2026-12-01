@@ -9,6 +9,7 @@
   --color-gold: #94692f;
   --font-heading: var(--font-cinzel), serif;
   --font-body: var(--font-cormorant), serif;
+  --font-script: var(--font-script), cursive;
   --font-deva: var(--font-devanagari), serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
