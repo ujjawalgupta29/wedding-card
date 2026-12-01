@@ -24,7 +24,7 @@ export const invite = {
   mapsQuery: "Wild Rose Resort, Pushkar",
   mapsUrl: "https://maps.app.goo.gl/7zN4gCpFd7f784Bj6",
   resortPhoto: "/photos/resort.jpg",
-  withBestCompliments: "Gupta's Family",
+  withBestCompliments: "The Gupta Family",
   whatsappNumber: "919079845518",
   // Covers every function: Mehndi (15 Feb, 11 AM) through Mangal Phere (ends after midnight on 16 Feb).
   calendar: { title: "Ujjawal & Srishti's Wedding", start: "20270215T110000", end: "20270217T010000" },
