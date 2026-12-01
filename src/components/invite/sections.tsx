@@ -189,10 +189,10 @@ export function VenueCard() {
       <Art src="/art/venue-bottom.webp" kind="rise" origin="bottom" />
       <Reveal kind="rise" className="absolute inset-x-0 top-[11%] flex flex-col items-center px-[8cqw] text-center">
         <Eyebrow>The venue</Eyebrow>
-        <h2 className={`${h} mt-[2cqw] text-[8cqw] leading-[1.05]`}>{invite.venueName}</h2>
+        <h2 className={`${h} mt-[2cqw] max-w-[60cqw] text-[8cqw] leading-[1.05]`}>{invite.venueName}</h2>
         <p className="mt-[2cqw] text-[4cqw]">{invite.venueAddress}</p>
         <a href={invite.mapsUrl} target="_blank" rel="noopener noreferrer" className={`${pill} mt-[3cqw]`}><MapPin className="size-[3.8cqw] text-gold" />Open in Google Maps</a>
-        <div className="mt-[4cqw] h-[26cqw] w-[60cqw] overflow-hidden rounded-md border border-gold/40 shadow-md">
+        <div className="mt-[4cqw] h-[24cqw] w-[56cqw] overflow-hidden rounded-md border border-gold/40 shadow-md">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={invite.resortPhoto} alt={invite.venueName} className="size-full object-cover" />
         </div>

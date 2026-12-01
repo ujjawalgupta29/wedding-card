@@ -15,7 +15,7 @@ const layouts: Record<string, Layout> = {
   haldi: { art: ["/art/haldi.webp"], box: "left-0 top-[28%] w-[62%]" },
   baraat: { art: ["/art/vivah.webp"], box: "left-[32%] top-[30%] w-[66%]" },
   dinner: { art: ["/art/rsvp-top.webp", "/art/rsvp-bottom.webp"], box: "left-0 top-[30%] w-full" },
-  phere: { art: ["/art/phere.webp"], box: "left-[13%] top-[34%] w-[73%]" },
+  phere: { art: ["/art/phere.webp"], box: "left-[26%] top-[40%] w-[70%]" },
 };
 
 function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
