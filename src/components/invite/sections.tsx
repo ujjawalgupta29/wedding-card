@@ -192,7 +192,7 @@ export function VenueCard() {
         <h2 className={`${h} mt-[2cqw] max-w-[60cqw] text-[8cqw] leading-[1.05]`}>{invite.venueName}</h2>
         <p className="mt-[2cqw] text-[4cqw]">{invite.venueAddress}</p>
         <a href={invite.mapsUrl} target="_blank" rel="noopener noreferrer" className={`${pill} mt-[3cqw]`}><MapPin className="size-[3.8cqw] text-gold" />Open in Google Maps</a>
-        <div className="mt-[4cqw] h-[24cqw] w-[56cqw] overflow-hidden rounded-md border border-gold/40 shadow-md">
+        <div className="mt-[4cqw] h-[30cqw] w-[64cqw] overflow-hidden rounded-md border border-gold/40 shadow-md">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={invite.resortPhoto} alt={invite.venueName} className="size-full object-cover" />
         </div>
