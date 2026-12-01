@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 const cinzel = Cinzel({ variable: "--font-cinzel", subsets: ["latin"], weight: ["400", "500", "600"] });
-const cormorant = Cormorant_Garamond({ variable: "--font-cormorant", subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"] });
+const cormorant = Cormorant_Garamond({ variable: "--font-cormorant", subsets: ["latin"], weight: ["400", "500", "600", "700"], style: ["normal", "italic"] });
 const devanagari = Tiro_Devanagari_Hindi({ variable: "--font-devanagari", subsets: ["devanagari"], weight: "400" });
 
 export const metadata: Metadata = {
