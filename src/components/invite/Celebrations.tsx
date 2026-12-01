@@ -88,7 +88,7 @@ export function CelebrationsRow() {
       <p className="text-[12px] uppercase tracking-[0.3em] text-gold">Save the dates</p>
       <h2 className={`${heading} mb-1 text-balance text-2xl sm:text-3xl`}>Join us for the celebrations</h2>
       <p className="mb-1 text-[15px]">Rituals, music and celebration</p>
-      <p className="mb-5 text-sm italic text-ink/70">All at {invite.venueShort}</p>
+      <p className="mb-5 text-sm italic text-ink/70">All at <strong className="font-bold">{invite.venueShort}</strong></p>
       <div className="relative w-full max-w-[460px]">
         <div ref={ref} onScroll={onScroll} className="flex w-full snap-x snap-mandatory gap-4 overflow-x-auto px-[16vw] pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-[90px]">
           {fns.map((fn, i) => (
