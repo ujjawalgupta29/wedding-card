@@ -187,16 +187,16 @@ export function VenueCard() {
     <Card>
       <Art src="/art/venue-top.webp" kind="drop" origin="top right" />
       <Art src="/art/venue-bottom.webp" kind="rise" origin="bottom" />
-      <Reveal kind="rise" className="absolute inset-x-0 top-[13%] flex flex-col items-center px-[8cqw] text-center">
+      <Reveal kind="rise" className="absolute inset-x-0 top-[11%] flex flex-col items-center px-[8cqw] text-center">
         <Eyebrow>The venue</Eyebrow>
-        <h2 className={`${h} mt-[3cqw] text-[9cqw] leading-[1.05]`}>{invite.venueName}</h2>
-        <p className="mt-[3cqw] text-[4cqw]">{invite.venueAddress}</p>
-        <a href={invite.mapsUrl} target="_blank" rel="noopener noreferrer" className={`${pill} mt-[4cqw]`}><MapPin className="size-[3.8cqw] text-gold" />Open in Google Maps</a>
-        <div className="mt-[6cqw] h-[34cqw] w-[72cqw] overflow-hidden rounded-md border border-gold/40 shadow-md">
+        <h2 className={`${h} mt-[2cqw] text-[8cqw] leading-[1.05]`}>{invite.venueName}</h2>
+        <p className="mt-[2cqw] text-[4cqw]">{invite.venueAddress}</p>
+        <a href={invite.mapsUrl} target="_blank" rel="noopener noreferrer" className={`${pill} mt-[3cqw]`}><MapPin className="size-[3.8cqw] text-gold" />Open in Google Maps</a>
+        <div className="mt-[4cqw] h-[26cqw] w-[60cqw] overflow-hidden rounded-md border border-gold/40 shadow-md">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={invite.resortPhoto} alt={invite.venueName} className="size-full object-cover" />
         </div>
-        <p className="mt-[5cqw] text-[3.4cqw] italic text-ink/80">With best compliments: {invite.withBestCompliments}</p>
+        <p className="mt-[3cqw] text-[3.4cqw] italic text-ink/80">With best compliments: {invite.withBestCompliments}</p>
       </Reveal>
     </Card>
   );
