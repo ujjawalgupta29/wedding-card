@@ -4,6 +4,12 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  --color-paper: #fbf5e6;
+  --color-ink: #3a3d1e;
+  --color-gold: #a97c3c;
+  --font-heading: var(--font-cinzel), serif;
+  --font-body: var(--font-cormorant), serif;
+  --font-deva: var(--font-devanagari), serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
@@ -117,8 +123,17 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-paper text-ink;
   }
+}
+
+/* Gold foil gradient for the couple's names */
+.text-gold-foil {
+  background-image: linear-gradient(180deg, #e7c583 0%, #c79a52 38%, #8a5a24 62%, #c9a86a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
 }
 
 /* Hide Next.js error overlay portal */
