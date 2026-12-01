@@ -27,9 +27,10 @@ function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
       <div className={`absolute flex flex-col items-center px-[4cqw] text-center ${l.box}`}>
         <p className="text-[3.4cqw] uppercase tracking-[0.25em] text-gold">{day}</p>
         <p className="text-[max(15px,3.2cqw)] uppercase tracking-[0.2em] text-gold">{rest.join(", ")}</p>
-        {fn.tagline && <p className="mt-[3cqw] text-[3.8cqw] italic">({fn.tagline})</p>}
-        <p className={`${heading} mt-[3cqw] text-[8cqw] leading-[1.05]`}>{fn.name}</p>
+        <p className={`${heading} mt-[3cqw] text-[8cqw] leading-[1.05]`}>{fn.tagline ?? fn.name}</p>
+        {fn.tagline && <p className="mt-[3cqw] text-[3.8cqw] italic">({fn.name})</p>}
         <p className="mt-[4cqw] text-[4.6cqw]">{fn.time}</p>
+        <ThemePill fn={fn} />
       </div>
     </div>
   );
@@ -38,13 +39,13 @@ function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
 function ThemePill({ fn }: { fn: Fn }) {
   if (!fn.dress?.length) return null;
   return (
-    <div className="mx-auto mt-3 flex w-fit flex-col items-center gap-1 rounded-2xl border border-gold/50 bg-paper px-4 py-2 text-ink">
-      <span className="text-[12px] uppercase tracking-[0.25em] text-gold">Dress code</span>
-      <span className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[14px]">
+    <div className="mt-[4cqw] flex w-fit max-w-full flex-col items-center gap-[0.5cqw] rounded-2xl border border-gold/50 bg-paper/80 px-[3cqw] py-[1.5cqw] text-ink">
+      <span className="text-[2.4cqw] uppercase tracking-[0.25em] text-gold">Dress code</span>
+      <span className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[3cqw]">
         {fn.dress.map((d, i) => (
           <span key={d.text} className="flex items-center gap-1.5">
             {i > 0 && <span aria-hidden className="mr-1.5 text-gold">·</span>}
-            <span className="flex -space-x-1">{d.colours.map((c) => <i key={c} className="block size-3.5 rounded-full border border-black/15" style={{ background: c }} />)}</span>
+            <span className="flex -space-x-1">{d.colours.map((c) => <i key={c} className="block size-[2.8cqw] rounded-full border border-black/15" style={{ background: c }} />)}</span>
             <span className="first-letter:uppercase">{d.text}</span>
           </span>
         ))}
@@ -95,7 +96,6 @@ export function CelebrationsRow() {
               <button type="button" onClick={() => setOpenFn(fn)} aria-label={`Open ${fn.name}`} className={`block w-full overflow-hidden rounded-md shadow-lg ring-1 ring-gold/30 transition-transform ${i === active ? "scale-100" : "scale-95 opacity-80"}`}>
                 <FnCard fn={fn} animate={false} />
               </button>
-              <ThemePill fn={fn} />
             </div>
           ))}
         </div>
@@ -113,7 +113,6 @@ export function CelebrationsRow() {
             <motion.div className={`${size} max-h-[calc(100svh-70px)] overflow-hidden`} initial={{ scale: 0.9 }} animate={{ scale: 1 }} exit={{ scale: 0.9 }} onClick={(e) => e.stopPropagation()}>
               <FnCard fn={openFn} />
             </motion.div>
-            <div onClick={(e) => e.stopPropagation()}><ThemePill fn={openFn} /></div>
           </motion.div>
         )}
       </AnimatePresence>

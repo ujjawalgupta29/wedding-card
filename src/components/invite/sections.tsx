@@ -30,7 +30,7 @@ export function FamiliesCard() {
       <Art src="/art/families-top.webp" kind="drop" origin="top left" />
       <Art src="/art/families-bottom.webp" kind="rise" origin="bottom right" />
       <Reveal kind="rise" className="absolute inset-x-0 top-[27%] flex flex-col items-center px-[8cqw] text-center">
-        <p className="text-[3.6cqw] italic">With the blessings of their families</p>
+        <p className="text-[3.6cqw] italic">With the blessings of our families</p>
         <p className="mb-[4cqw] mt-[1cqw] text-[3.6cqw] italic">we joyfully invite you to the wedding of</p>
         <p className={`${h} text-gold-foil text-[10cqw] leading-none`}>{f.groom}</p>
         <p className="mt-[1.5cqw] text-[3.4cqw] italic">{f.groomParents}</p>
