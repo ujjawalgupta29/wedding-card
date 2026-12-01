@@ -41,7 +41,7 @@ export const invite = {
   functions: [
     { key: "mehndi", name: "Mehndi Ceremony", tagline: "Inked in Love", date: "Monday, 15th Feb 2027", time: "11:15 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Shades of Green", colours: ["#3f6b3a", "#7fa35b", "#b9cf8e"] }] },
     { key: "sangeet", name: "Sangeet", tagline: "Beats and Blings", date: "Monday, 15th Feb 2027", time: "7:15 PM", venue: "Wild Rose Resort, Pushkar" },
-    { key: "haldi", name: "Haldi", tagline: "Turmeric and Thumkas", date: "Tuesday, 16th Feb 2027", time: "11:15 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Men in Powder Blue", colours: ["#b0c9e6"] }, { text: "Women in Pink", colours: ["#f2b6c6"] }] },
+    { key: "haldi", name: "Haldi", tagline: "Turmeric and Thumkas", date: "Tuesday, 16th Feb 2027", time: "11:15 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "👨 Powder Blue", colours: ["#b0c9e6"] }, { text: "👩 Pink", colours: ["#f2b6c6"] }] },
     { key: "baraat", name: "Baraat Swagat", tagline: "The Grand Welcome", date: "Tuesday, 16th Feb 2027", time: "8:15 PM", venue: "Wild Rose Resort, Pushkar" },
     { key: "dinner", name: "Wedding Dinner", tagline: "A feast of love", date: "Tuesday, 16th Feb 2027", time: "9:15 PM onwards", venue: "Wild Rose Resort, Pushkar" },
     { key: "phere", name: "Mangal Phere", tagline: "Eternal Vows", date: "Tuesday, 16th Feb 2027", time: "11:15 PM", venue: "Wild Rose Resort, Pushkar" },
