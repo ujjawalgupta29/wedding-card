@@ -44,7 +44,7 @@ export const invite = {
     { key: "haldi", name: "Haldi", tagline: "Turmeric and Thumkas", date: "Tuesday, 16th Feb 2027", time: "11:00 AM", venue: "Wild Rose Resort, Pushkar", dress: [{ text: "Men in Powder Blue", colours: ["#b0c9e6"] }, { text: "Women in Pink", colours: ["#f2b6c6"] }] },
     { key: "baraat", name: "Baraat Swagat", tagline: "The Grand Welcome", date: "Tuesday, 16th Feb 2027", time: "8:00 PM", venue: "Wild Rose Resort, Pushkar" },
     { key: "dinner", name: "Wedding Dinner", tagline: "A feast of love", date: "Tuesday, 16th Feb 2027", time: "8:30 PM onwards", venue: "Wild Rose Resort, Pushkar" },
-    { key: "phere", name: "Mangal Phere", tagline: "Eternal Vows", date: "Tuesday, 16th Feb 2027", time: "11:30 PM", venue: "Wild Rose Resort, Pushkar" },
+    { key: "phere", name: "Mangal Phere", tagline: "Eternal Vows", date: "Tuesday, 16th Feb 2027", time: "10:30 PM", venue: "Wild Rose Resort, Pushkar" },
   ] as Fn[],
   rsvp: [{ name: "Dr. Arun Gupta", phone: "+91 94142 46833" }] as { name: string; phone: string }[],
   // Portrait photos in /public/photos; the section stays hidden while empty.
