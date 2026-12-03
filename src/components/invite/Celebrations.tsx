@@ -33,7 +33,7 @@ function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
       <div className={`absolute flex flex-col items-center px-[4cqw] text-center ${l.box}`}>
         <p className="text-[3.4cqw] uppercase tracking-[0.25em] text-gold">{day}</p>
         <p className="text-[max(15px,3.2cqw)] uppercase tracking-[0.2em] text-gold">{rest.join(", ")}</p>
-        <p className={`${heading} mt-[3cqw] text-[12cqw] leading-[1.05] first-letter:text-[1.3em]`}><CardTitle text={fn.tagline ?? fn.name} /></p>
+        <p className={`${heading} mt-[3cqw] text-[12cqw] leading-[1.05]`}><CardTitle text={fn.tagline ?? fn.name} /></p>
         {fn.tagline && <p className="mt-[3cqw] text-[3.8cqw] italic">({fn.name})</p>}
         <p className="mt-[4cqw] text-[4.6cqw]">{fn.time}</p>
         <ThemePill fn={fn} />
@@ -47,11 +47,11 @@ function ThemePill({ fn, className = "" }: { fn: Fn; className?: string }) {
   return (
     <div className={`mt-[4cqw] ${className} flex w-fit max-w-full flex-col items-center gap-[0.5cqw] rounded-2xl border border-gold/50 bg-paper/80 px-[3cqw] py-[1.5cqw] text-ink`}>
       <span className="text-[2.4cqw] uppercase tracking-[0.25em] text-gold">Dress code</span>
-      <span className="flex flex-col items-start gap-y-[1cqw] text-[3cqw]">
+      <span className="grid grid-cols-[auto_auto] items-center justify-start gap-x-[1.5cqw] gap-y-[1cqw] text-[3cqw]">
         {fn.dress.map((d) => (
-          <span key={d.text} className="flex items-center gap-1.5">
-            <span className="flex w-[8cqw] shrink-0 -space-x-1">{d.colours.map((c) => <i key={c} className="block size-[2.8cqw] rounded-full border border-black/15" style={{ background: c }} />)}</span>
-            <span className="first-letter:uppercase">{d.text}</span>
+          <span key={d.text} className="contents">
+            <span className="flex -space-x-1">{d.colours.map((c) => <i key={c} className="block size-[2.8cqw] rounded-full border border-black/15" style={{ background: c }} />)}</span>
+            <span className="text-left first-letter:uppercase">{d.text}</span>
           </span>
         ))}
       </span>
