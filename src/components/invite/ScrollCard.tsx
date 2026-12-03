@@ -48,7 +48,7 @@ export function ScrollCard() {
       <Art src="/art/corner-bottom.webp" kind="rise" origin="bottom right" />
       {burst > 0 && <Petals key={burst} />}
 
-      <div className="absolute inset-x-0 top-[20%] flex flex-col items-center">
+      <div className="absolute inset-x-0 top-[17%] flex flex-col items-center">
         <div className={`${rod} w-[78cqw]`} />
         <motion.div
           role="button"
@@ -58,22 +58,22 @@ export function ScrollCard() {
           onKeyDown={(e) => { if (!open && (e.key === "Enter" || e.key === " ")) { setOpen(true); setBurst((b) => b + 1); } }}
           className="w-[68cqw] cursor-pointer overflow-hidden border-x border-[#e6dcc0] bg-[#fdfaf0] shadow-[0_6px_14px_rgba(80,60,20,0.18)]"
           initial={false}
-          animate={{ height: open ? "110cqw" : "30cqw" }}
+          animate={{ height: open ? "118cqw" : "30cqw" }}
           transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
         >
-          <div className="flex flex-col items-center px-[4cqw] pt-[2.5cqw] text-center">
+          <div className="flex flex-col items-center px-[4cqw] pb-[6cqw] pt-[2.5cqw] text-center">
             <Monogram />
             <motion.div initial={false} animate={{ opacity: open ? 1 : 0 }} transition={{ duration: 0.9, delay: open ? 0.7 : 0 }} className="flex flex-col items-center">
-              <p className="mt-[5cqw] text-[max(12px,2.6cqw)] uppercase tracking-[0.3em] text-gold">Wedding Invitation</p>
-              <p className={`${heading} text-gold-foil mt-[1.5cqw] px-[3cqw] pb-[2cqw] pt-[1cqw] text-[14cqw] leading-[1.2]`}>{invite.groom}</p>
+              <p className="mt-[3cqw] text-[max(12px,2.6cqw)] uppercase tracking-[0.3em] text-gold">Wedding Invitation</p>
+              <p className={`${heading} text-gold-foil mt-[1.5cqw] px-[3cqw] pb-[1cqw] pt-[1cqw] text-[14cqw] leading-[1.2]`}>{invite.groom}</p>
               <p className="my-[1.5cqw] text-[max(11px,2.4cqw)] uppercase tracking-[0.3em] text-gold">and</p>
-              <p className={`${heading} text-gold-foil px-[3cqw] pb-[2cqw] pt-[1cqw] text-[14cqw] leading-[1.2]`}>{invite.bride}</p>
+              <p className={`${heading} text-gold-foil px-[3cqw] pb-[1cqw] pt-[1cqw] text-[14cqw] leading-[1.2]`}>{invite.bride}</p>
               <a
                 href={calendarUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={(e) => e.stopPropagation()}
-                className="mt-[5cqw] inline-flex items-center gap-[1.5cqw] rounded-full border border-gold/50 bg-[#f1e7cf] px-[4cqw] py-[1.4cqw] text-[3.4cqw] font-semibold"
+                className="mt-[3cqw] inline-flex items-center gap-[1.5cqw] rounded-full border border-gold/50 bg-[#f1e7cf] px-[4cqw] py-[1.4cqw] text-[3.4cqw] font-semibold"
               >
                 <CalendarDays className="size-[3.6cqw] text-gold" />
                 {invite.dateLabel}
