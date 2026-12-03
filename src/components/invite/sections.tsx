@@ -24,6 +24,12 @@ export function BlessingsCard() {
   );
 }
 
+// "S/o Mrs. Suman & Dr. Arun Gupta" -> relation stays regular, parents' names go bold.
+function Parents({ text }: { text: string }) {
+  const [rel, ...names] = text.split(" ");
+  return <>{rel} <strong className="font-bold">{names.join(" ")}</strong></>;
+}
+
 export function FamiliesCard() {
   const f = invite.families;
   return (
@@ -34,10 +40,10 @@ export function FamiliesCard() {
         <p className="text-[3.6cqw] italic">With the blessings of our families</p>
         <p className="mb-[4cqw] mt-[1cqw] text-[3.6cqw] italic">we joyfully invite you to the wedding of</p>
         <p className={`${h} text-gold-foil px-[3cqw] pb-[2cqw] pt-[1cqw] text-[15cqw] leading-[1.2]`}>{f.groom}</p>
-        <p className="mt-[1.5cqw] text-[3.4cqw] italic">{f.groomParents}</p>
+        <p className="mt-[1.5cqw] text-[3.4cqw] italic"><Parents text={f.groomParents} /></p>
         <p className="my-[3cqw] text-[max(13px,2.8cqw)] uppercase tracking-[0.3em] text-gold">with</p>
         <p className={`${h} text-gold-foil px-[3cqw] pb-[2cqw] pt-[1cqw] text-[15cqw] leading-[1.2]`}>{f.bride}</p>
-        <p className="mt-[1.5cqw] text-[3.4cqw] italic">{f.brideParents}</p>
+        <p className="mt-[1.5cqw] text-[3.4cqw] italic"><Parents text={f.brideParents} /></p>
         <p className="mt-[5cqw] text-[3.8cqw]">{f.dateLine}</p>
       </Reveal>
     </Card>
