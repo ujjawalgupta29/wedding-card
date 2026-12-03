@@ -46,7 +46,7 @@ export const invite = {
     { key: "dinner", name: "Wedding Dinner", tagline: "A Feast of Love", date: "Tuesday, 16th Feb 2027", time: "8:30 PM onwards", venue: "Wild Rose Resort, Pushkar" },
     { key: "phere", name: "Mangal Phere", tagline: "Eternal Vows", date: "Tuesday, 16th Feb 2027", time: "11:15 PM", venue: "Wild Rose Resort, Pushkar" },
   ] as Fn[],
-  rsvp: [{ name: "Dr. Arun Gupta", phone: "+91 94142 46833" }] as { name: string; phone: string }[],
+  rsvp: [{ name: "Dr. Arun Gupta", address: "#22B, Sec - 6, Hanumangarh Junction, Rajasthan", phone: "+91 94142 46833" }] as { name: string; address?: string; phone: string }[],
   // Portrait photos in /public/photos; the section stays hidden while empty.
   preWeddingPhotos: ["/photos/prewed-4.webp", "/photos/prewed-5.webp", "/photos/prewed-2.webp", "/photos/prewed-3.webp"] as string[],
 };

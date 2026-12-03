@@ -177,6 +177,7 @@ export function RsvpCard() {
         {invite.rsvp.map((r) => (
           <div key={r.name} className="flex flex-col items-center gap-[2cqw]">
             <p className="text-[4.4cqw]">{r.name}</p>
+            {r.address && <p className="-mt-[1cqw] max-w-[64cqw] text-[3.4cqw] italic">{r.address}</p>}
             {r.phone && (
               <a href={`tel:${r.phone.replace(/[^\d+]/g, "")}`} className={pill}>
                 <Phone className="size-[3.8cqw] text-gold" />{r.phone}
