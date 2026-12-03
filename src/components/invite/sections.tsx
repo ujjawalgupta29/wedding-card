@@ -184,7 +184,7 @@ export function RsvpCard() {
             )}
           </div>
         ))}
-        <div className="mt-[3cqw] flex flex-col items-center">
+        <div className="mt-[3cqw] flex flex-col items-end self-end text-right">
           <p className="text-[3.4cqw] italic text-gold">With Best Compliments from:</p>
           {invite.complimentsFrom.map((n) => <p key={n} className="text-[4cqw] font-semibold">{n}</p>)}
         </div>
