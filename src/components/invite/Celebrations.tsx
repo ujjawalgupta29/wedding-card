@@ -30,16 +30,16 @@ function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
         <p className={`${heading} mt-[3cqw] text-[12cqw] leading-[1.05]`}>{fn.tagline ?? fn.name}</p>
         {fn.tagline && <p className="mt-[3cqw] text-[3.8cqw] italic">({fn.name})</p>}
         <p className="mt-[4cqw] text-[4.6cqw]">{fn.time}</p>
-        <ThemePill fn={fn} />
+        <ThemePill fn={fn} className={fn.key === "haldi" ? "self-start" : ""} />
       </div>
     </div>
   );
 }
 
-function ThemePill({ fn }: { fn: Fn }) {
+function ThemePill({ fn, className = "" }: { fn: Fn; className?: string }) {
   if (!fn.dress?.length) return null;
   return (
-    <div className="mt-[4cqw] flex w-fit max-w-full flex-col items-center gap-[0.5cqw] rounded-2xl border border-gold/50 bg-paper/80 px-[3cqw] py-[1.5cqw] text-ink">
+    <div className={`mt-[4cqw] ${className} flex w-fit max-w-full flex-col items-center gap-[0.5cqw] rounded-2xl border border-gold/50 bg-paper/80 px-[3cqw] py-[1.5cqw] text-ink`}>
       <span className="text-[2.4cqw] uppercase tracking-[0.25em] text-gold">Dress code</span>
       <span className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[3cqw]">
         {fn.dress.map((d, i) => (
