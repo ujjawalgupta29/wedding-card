@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Cinzel, Great_Vibes, Cormorant_Garamond, Tiro_Devanagari_Hindi } from "next/font/google";
+import { Geist, Geist_Mono, Cinzel, Parisienne, Cormorant_Garamond, Tiro_Devanagari_Hindi } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner"
@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 const cinzel = Cinzel({ variable: "--font-cinzel", subsets: ["latin"], weight: ["400", "500", "600"] });
-const script = Great_Vibes({ variable: "--font-script", subsets: ["latin"], weight: "400" });
+const script = Parisienne({ variable: "--font-script", subsets: ["latin"], weight: "400" });
 const cormorant = Cormorant_Garamond({ variable: "--font-cormorant", subsets: ["latin"], weight: ["400", "500", "600", "700"], style: ["normal", "italic"] });
 const devanagari = Tiro_Devanagari_Hindi({ variable: "--font-devanagari", subsets: ["devanagari"], weight: "400" });
 

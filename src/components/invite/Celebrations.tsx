@@ -18,12 +18,6 @@ const layouts: Record<string, Layout> = {
   phere: { art: ["/art/phere.webp"], box: "left-[26%] top-[40%] w-[70%]" },
 };
 
-// Great Vibes draws a lone capital "A" like a lowercase letter, so use a block capital for it.
-function CardTitle({ text }: { text: string }) {
-  if (!text.startsWith("A ")) return <>{text}</>;
-  return <><span className="font-heading text-[0.8em]">A</span>{text.slice(1)}</>;
-}
-
 function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
   const l = layouts[fn.key] ?? layouts.dinner;
   const [day, ...rest] = fn.date.split(", ");
@@ -33,7 +27,7 @@ function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
       <div className={`absolute flex flex-col items-center px-[4cqw] text-center ${l.box}`}>
         <p className="text-[3.4cqw] uppercase tracking-[0.25em] text-gold">{day}</p>
         <p className="text-[max(15px,3.2cqw)] uppercase tracking-[0.2em] text-gold">{rest.join(", ")}</p>
-        <p className={`${heading} mt-[3cqw] text-[12cqw] leading-[1.05]`}><CardTitle text={fn.tagline ?? fn.name} /></p>
+        <p className={`${heading} mt-[3cqw] text-[12cqw] leading-[1.05]`}>{fn.tagline ?? fn.name}</p>
         {fn.tagline && <p className="mt-[3cqw] text-[3.8cqw] italic">({fn.name})</p>}
         <p className="mt-[4cqw] text-[4.6cqw]">{fn.time}</p>
         <ThemePill fn={fn} />
