@@ -58,7 +58,7 @@ export function ScrollCard() {
           onKeyDown={(e) => { if (!open && (e.key === "Enter" || e.key === " ")) { setOpen(true); setBurst((b) => b + 1); } }}
           className="w-[68cqw] cursor-pointer overflow-hidden border-x border-[#e6dcc0] bg-[#fdfaf0] shadow-[0_6px_14px_rgba(80,60,20,0.18)]"
           initial={false}
-          animate={{ height: open ? "96cqw" : "30cqw" }}
+          animate={{ height: open ? "110cqw" : "30cqw" }}
           transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
         >
           <div className="flex flex-col items-center px-[4cqw] pt-[2.5cqw] text-center">
