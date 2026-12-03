@@ -30,7 +30,7 @@ function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
         <p className={`${heading} mt-[3cqw] text-[12cqw] leading-[1.05] first-letter:text-[1.3em]`}>{fn.tagline ?? fn.name}</p>
         {fn.tagline && <p className="mt-[3cqw] text-[3.8cqw] italic">({fn.name})</p>}
         <p className="mt-[4cqw] text-[4.6cqw]">{fn.time}</p>
-        <ThemePill fn={fn} className={fn.key === "haldi" ? "self-start" : ""} />
+        <ThemePill fn={fn} />
       </div>
     </div>
   );
@@ -41,11 +41,10 @@ function ThemePill({ fn, className = "" }: { fn: Fn; className?: string }) {
   return (
     <div className={`mt-[4cqw] ${className} flex w-fit max-w-full flex-col items-center gap-[0.5cqw] rounded-2xl border border-gold/50 bg-paper/80 px-[3cqw] py-[1.5cqw] text-ink`}>
       <span className="text-[2.4cqw] uppercase tracking-[0.25em] text-gold">Dress code</span>
-      <span className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[3cqw]">
-        {fn.dress.map((d, i) => (
+      <span className="flex flex-col items-start gap-y-[1cqw] text-[3cqw]">
+        {fn.dress.map((d) => (
           <span key={d.text} className="flex items-center gap-1.5">
-            {i > 0 && <span aria-hidden className="mr-1.5 text-gold">·</span>}
-            <span className="flex -space-x-1">{d.colours.map((c) => <i key={c} className="block size-[2.8cqw] rounded-full border border-black/15" style={{ background: c }} />)}</span>
+            <span className="flex w-[8cqw] shrink-0 -space-x-1">{d.colours.map((c) => <i key={c} className="block size-[2.8cqw] rounded-full border border-black/15" style={{ background: c }} />)}</span>
             <span className="first-letter:uppercase">{d.text}</span>
           </span>
         ))}
