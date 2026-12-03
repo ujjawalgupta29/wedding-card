@@ -27,7 +27,7 @@ function FnCard({ fn, animate = true }: { fn: Fn; animate?: boolean }) {
       <div className={`absolute flex flex-col items-center px-[4cqw] text-center ${l.box}`}>
         <p className="text-[3.4cqw] uppercase tracking-[0.25em] text-gold">{day}</p>
         <p className="text-[max(15px,3.2cqw)] uppercase tracking-[0.2em] text-gold">{rest.join(", ")}</p>
-        <p className={`${heading} mt-[3cqw] text-[12cqw] leading-[1.05]`}>{fn.tagline ?? fn.name}</p>
+        <p className={`${heading} mt-[3cqw] text-[12cqw] leading-[1.05] first-letter:text-[1.3em]`}>{fn.tagline ?? fn.name}</p>
         {fn.tagline && <p className="mt-[3cqw] text-[3.8cqw] italic">({fn.name})</p>}
         <p className="mt-[4cqw] text-[4.6cqw]">{fn.time}</p>
         <ThemePill fn={fn} className={fn.key === "haldi" ? "self-start" : ""} />
