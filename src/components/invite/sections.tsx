@@ -135,7 +135,7 @@ export function PhotosCard() {
       <Art src="/art/corner-top.webp" kind="drop" origin="top left" />
       <Art src="/art/lotus.webp" kind="rise" origin="bottom" />
       <Reveal kind="rise" className="absolute inset-x-0 top-[26%] flex flex-col items-center gap-[3cqw] px-[9cqw] text-center">
-        <h2 className={`font-names text-[12cqw]`}>Share photos</h2>
+        <h2 className={`font-names text-[12cqw]`}>Share Photos</h2>
         <p className="text-[3.8cqw] italic">Clicked a lovely moment of the couple?<br />Add it to their wedding album</p>
         <button type="button" onClick={() => input.current?.click()} className="flex w-full flex-col items-center gap-[1.5cqw] rounded-md border border-dashed border-gold bg-white/50 py-[6cqw] text-[4cqw]">
           <Camera className="size-[6cqw] text-gold" />Tap to add photos of the couple
