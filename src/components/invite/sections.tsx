@@ -172,7 +172,6 @@ export function RsvpCard() {
       <Art src="/art/rsvp-bottom.webp" kind="rise" origin="bottom left" />
       <Reveal kind="rise" className="absolute inset-x-0 top-[28%] flex flex-col items-center gap-[2cqw] px-[10cqw] text-center">
         <p className="text-[3.8cqw] italic">Your gracious presence will make<br />our celebration truly special</p>
-        <p className="mt-[2cqw] text-[3.8cqw] italic">We look forward to celebrating<br />this joyous occasion with you</p>
         <h2 className={`${hc} my-[2cqw] text-[14cqw] leading-none`}>RSVP</h2>
         {invite.rsvp.map((r) => (
           <div key={r.name} className="flex flex-col items-center gap-[2cqw]">
@@ -185,6 +184,10 @@ export function RsvpCard() {
             )}
           </div>
         ))}
+        <div className="mt-[3cqw] flex flex-col items-center">
+          <p className="text-[3.4cqw] italic text-gold">With Best Compliments from:</p>
+          {invite.complimentsFrom.map((n) => <p key={n} className="text-[4cqw] font-semibold">{n}</p>)}
+        </div>
       </Reveal>
     </Card>
   );

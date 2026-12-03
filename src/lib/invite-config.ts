@@ -25,6 +25,7 @@ export const invite = {
   mapsUrl: "https://maps.app.goo.gl/7zN4gCpFd7f784Bj6",
   resortPhoto: "/photos/resort.jpg",
   withBestCompliments: "The Gupta Family",
+  complimentsFrom: ["Surender Gupta", "Lt. Narender Gupta"] as string[],
   whatsappNumber: "919079845518",
   // Covers every function: Mehndi (15 Feb, 11:15 AM) through Mangal Phere (ends after midnight on 16 Feb).
   calendar: { title: "Ujjawal & Srishti's Wedding", start: "20270215T111500", end: "20270217T010000" },
