@@ -84,7 +84,7 @@ export function WishesCard() {
     <Card>
       <Art src="/art/corner-top.webp" kind="drop" origin="top left" />
       <Reveal kind="rise" className="absolute inset-x-0 top-[28%] flex flex-col items-center gap-[3cqw] px-[9cqw] text-center">
-        <h2 className={`${h} text-[12cqw]`}>Send your wishes</h2>
+        <h2 className={`font-names text-[12cqw]`}>Send your wishes</h2>
         <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Your name" className="w-full rounded-md border border-gold/40 bg-white/60 px-[3cqw] py-[2.4cqw] text-[4cqw] outline-none focus:border-gold" />
         <textarea value={msg} onChange={(e) => setMsg(e.target.value)} rows={4} placeholder="Write a message for the couple" className="w-full resize-none rounded-md border border-gold/40 bg-white/60 px-[3cqw] py-[2.4cqw] text-[4cqw] outline-none focus:border-gold" />
         <button type="button" disabled={!ok} onClick={send} className={`${pill} disabled:opacity-50`}><Send className="size-[3.8cqw]" />Send wishes on WhatsApp</button>
@@ -135,7 +135,7 @@ export function PhotosCard() {
       <Art src="/art/corner-top.webp" kind="drop" origin="top left" />
       <Art src="/art/lotus.webp" kind="rise" origin="bottom" />
       <Reveal kind="rise" className="absolute inset-x-0 top-[26%] flex flex-col items-center gap-[3cqw] px-[9cqw] text-center">
-        <h2 className={`${h} text-[12cqw]`}>Share your photos</h2>
+        <h2 className={`font-names text-[12cqw]`}>Share photos</h2>
         <p className="text-[3.8cqw] italic">Clicked a lovely moment of the couple?<br />Add it to their wedding album</p>
         <button type="button" onClick={() => input.current?.click()} className="flex w-full flex-col items-center gap-[1.5cqw] rounded-md border border-dashed border-gold bg-white/50 py-[6cqw] text-[4cqw]">
           <Camera className="size-[6cqw] text-gold" />Tap to add photos of the couple
