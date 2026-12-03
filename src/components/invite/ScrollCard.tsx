@@ -65,9 +65,9 @@ export function ScrollCard() {
             <Monogram />
             <motion.div initial={false} animate={{ opacity: open ? 1 : 0 }} transition={{ duration: 0.9, delay: open ? 0.7 : 0 }} className="flex flex-col items-center">
               <p className="mt-[3cqw] text-[max(12px,2.6cqw)] uppercase tracking-[0.3em] text-gold">Wedding Invitation</p>
-              <p className={`${heading} text-gold-foil mt-[1.5cqw] px-[3cqw] pb-[1cqw] pt-[1cqw] text-[14cqw] leading-[1.2]`}>{invite.groom}</p>
+              <p className={`font-names text-gold-foil mt-[1.5cqw] px-[3cqw] pb-[1cqw] pt-[1cqw] text-[14cqw] leading-[1.2]`}>{invite.groom}</p>
               <p className="my-[1.5cqw] text-[max(11px,2.4cqw)] uppercase tracking-[0.3em] text-gold">and</p>
-              <p className={`${heading} text-gold-foil px-[3cqw] pb-[1cqw] pt-[1cqw] text-[14cqw] leading-[1.2]`}>{invite.bride}</p>
+              <p className={`font-names text-gold-foil px-[3cqw] pb-[1cqw] pt-[1cqw] text-[14cqw] leading-[1.2]`}>{invite.bride}</p>
               <a
                 href={calendarUrl()}
                 target="_blank"

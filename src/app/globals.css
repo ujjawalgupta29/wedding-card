@@ -10,6 +10,7 @@
   --font-heading: var(--font-cinzel), serif;
   --font-body: var(--font-cormorant), serif;
   --font-script: var(--font-script), cursive;
+  --font-names: var(--font-names), cursive;
   --font-deva: var(--font-devanagari), serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);

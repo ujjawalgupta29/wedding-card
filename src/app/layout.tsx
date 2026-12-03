@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Cinzel, Parisienne, Cormorant_Garamond, Tiro_Devanagari_Hindi } from "next/font/google";
+import { Geist, Geist_Mono, Cinzel, Parisienne, Great_Vibes, Cormorant_Garamond, Tiro_Devanagari_Hindi } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner"
@@ -16,6 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 const cinzel = Cinzel({ variable: "--font-cinzel", subsets: ["latin"], weight: ["400", "500", "600"] });
+const names = Great_Vibes({ variable: "--font-names", subsets: ["latin"], weight: "400" });
 const script = Parisienne({ variable: "--font-script", subsets: ["latin"], weight: "400" });
 const cormorant = Cormorant_Garamond({ variable: "--font-cormorant", subsets: ["latin"], weight: ["400", "500", "600", "700"], style: ["normal", "italic"] });
 const devanagari = Tiro_Devanagari_Hindi({ variable: "--font-devanagari", subsets: ["devanagari"], weight: "400" });
@@ -33,7 +34,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${cinzel.variable} ${script.variable} ${cormorant.variable} ${devanagari.variable} antialiased font-body`}
+        className={`${geistSans.variable} ${geistMono.variable} ${cinzel.variable} ${script.variable} ${names.variable} ${cormorant.variable} ${devanagari.variable} antialiased font-body`}
       >
         <TooltipProvider>
           <Toaster />
