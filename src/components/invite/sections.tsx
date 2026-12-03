@@ -33,10 +33,10 @@ export function FamiliesCard() {
       <Reveal kind="rise" className="absolute inset-x-0 top-[27%] flex flex-col items-center px-[8cqw] text-center">
         <p className="text-[3.6cqw] italic">With the blessings of our families</p>
         <p className="mb-[4cqw] mt-[1cqw] text-[3.6cqw] italic">we joyfully invite you to the wedding of</p>
-        <p className={`${h} text-gold-foil text-[15cqw] leading-none`}>{f.groom}</p>
+        <p className={`${h} text-gold-foil px-[3cqw] pb-[2cqw] pt-[1cqw] text-[15cqw] leading-[1.2]`}>{f.groom}</p>
         <p className="mt-[1.5cqw] text-[3.4cqw] italic">{f.groomParents}</p>
         <p className="my-[3cqw] text-[max(13px,2.8cqw)] uppercase tracking-[0.3em] text-gold">with</p>
-        <p className={`${h} text-gold-foil text-[15cqw] leading-none`}>{f.bride}</p>
+        <p className={`${h} text-gold-foil px-[3cqw] pb-[2cqw] pt-[1cqw] text-[15cqw] leading-[1.2]`}>{f.bride}</p>
         <p className="mt-[1.5cqw] text-[3.4cqw] italic">{f.brideParents}</p>
         <p className="mt-[5cqw] text-[3.8cqw]">{f.dateLine}</p>
       </Reveal>
